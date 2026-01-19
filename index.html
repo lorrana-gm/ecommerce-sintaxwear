@@ -7,7 +7,10 @@
   <link rel="stylesheet" href="./src/css/reset.css">
   <link rel="stylesheet" href="./src/css/variables.css">
   <link rel="stylesheet" href="./src/css/style.css">
+  <link rel="stylesheet" href="./src/css/responsive.css">
   <title>SyntaxWear - Tênis e Skeakers Online</title>
+  <meta name="description"
+    content="Compre os melhores tênis e sneakers online na SyntaxWear. Encontre modelos exclusivos, ofertas impedíveis e frete grátis para todo o Brasil" />
 </head>
 
 <body>
@@ -18,125 +21,178 @@
       </a>
     </h1>
 
-    <nav class="nav-center" aria-label="Categorias Principais">
-      <ul>
-        <li><a href="#">Masculino</a></li>
-        <li><a href="#">Feminino</a></li>
-        <li><a href="#">Outlet</a></li>
-      </ul>
-    </nav>
+    <input type="checkbox" class="menu-toggle" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">
+        <img src="./src/images/icons/hamburguer.svg" alt="Menu mobile">
+      </label>
 
-    <nav class="nav-right" aria-label="Menu do Usuário">
-      <ul>
-        <li><a href="#">Nossas lojas</a></li>
-        <li><a href="#">Sobre</a></li>
-        <li class="user-logo">
-          <a href="#" aria-label="Minha Conta">
-            <img src="./src/images/icons/user.svg" alt="Ícone de Usuário">
-          </a>
-        </li>
-        <li><a href="#" aria-label="Central de Ajuda">
-          <img src="./src/images/icons/help.svg" alt="Ícone de Ajuda">
-        </a></li>
-        <li><a href="#" aria-label="Carrinho">
-          <img src="./src/images/icons/bag.svg" alt="Ícone de Sacola">
-        </a></li>
-      </ul>
+    <nav class="nav-container">
+      <nav class="nav-center" aria-label="Categorias Principais">
+        <ul>
+          <li><a href="#">Masculino</a></li>
+          <li><a href="#">Feminino</a></li>
+          <li><a href="#">Outlet</a></li>
+        </ul>
+      </nav>
+
+      <nav class="nav-right" aria-label="Menu do Usuário">
+        <ul>
+          <li><a href="#">Nossas lojas</a></li>
+          <li><a href="#">Sobre</a></li>
+          <li class="user-logo">
+            <a href="#" aria-label="Minha Conta">
+              <img src="./src/images/icons/user.svg" alt="Ícone de Usuário">
+            </a>
+          </li>
+          <li><a href="#" aria-label="Central de Ajuda">
+              <img src="./src/images/icons/help.svg" alt="Ícone de Ajuda">
+            </a></li>
+          <li><a href="#" aria-label="Carrinho">
+              <img src="./src/images/icons/bag.svg" alt="Ícone de Sacola">
+            </a></li>
+        </ul>
+      </nav>
     </nav>
   </header>
-
   <main>
     <!-- Seção Hero -->
     <section class="hero-section">
       <div class="hero-overlay">
-      <div class="hero-content">
-        <span class="hero-subtitle">Krypton One</span>
-        <h2 class="hero-title">Transforme qualquer passo em presença.</h2>
-        <div class="hero-buttons">
-          <a class="btn btn-outline" href="#">Ver modelos</a>
-          <a class="btn btn-filled" href="#">Comprar</a>
+        <div class="hero-content">
+          <span class="hero-subtitle">Krypton One</span>
+          <h2 class="hero-title">Transforme qualquer passo em presença.</h2>
+          <div class="hero-buttons">
+            <a class="btn btn-outline" href="#">Ver modelos</a>
+            <a class="btn btn-filled" href="#">Comprar</a>
+          </div>
         </div>
       </div>
+    </section>
+
+    <!-- Seção de categorias de tênis -->
+    <section class="categories-section">
+      <div class="category-card casual"> <a href="#" class="category-link">
+          <span class="overlay"></span>
+          <span class="category-name btn btn-outline">Casual</span>
+        </a></div>
+
+      <div class="category-card esporte"><a href="#" class="category-link">
+          <span class="overlay"></span>
+          <span class="category-name btn btn-outline">Esporte</span>
+        </a></div>
+
+      <div class="category-card moderno"><a href="#" class="category-link">
+          <span class="overlay"></span>
+          <span class="category-name btn btn-outline">Moderno</span>
+        </a></div>
+
+      <div class="category-card futurista"> <a href="#" class="category-link">
+          <span class="overlay"></span>
+          <span class="category-name btn btn-outline">Futurista</span>
+        </a></div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="grid-section">
+      <div class="card highlight">
+        <div class="top1-content">
+          <h3 class="card-title">Krypton One</h3>
+          <p class="card-subtitle">Estilo Urbano com atitude</p>
+          <div class="cta-group">
+            <a href="#" class="btn btn-outline">Feminino</a>
+            <a href="#" class="btn btn-outline">Masculino</a>
+          </div>
+        </div>
       </div>
-    </section>
-
-    <!-- Seção de Produtos -->
-    <section id="produtos">
-      <h2></h2>
-
-      <div class="products-grid">
-        <article>
-          <h3></h3>
-          <p></p>
-          <p><strong></strong></p>
-          <button class="btn">Adicionar ao Carrinho</button>
-        </article>
-
-        <article>
-          <h3>Moletom Dev</h3>
-          <p>Moletom perfeito para maratonas de programação. Bolsos laterais espaçosos e design ergonômico.</p>
-          <p><strong>R$ 129,90</strong></p>
-          <button class="btn">Adicionar ao Carrinho</button>
-        </article>
-
-        <article>
-          <h3>Boné Debug</h3>
-          <p>Boné ajustável com logo minimalista. Ideal para proteger do sol durante coding sessions ao ar livre.</p>
-          <p><strong>R$ 49,90</strong></p>
-          <button class="btn">Adicionar ao Carrinho</button>
-        </article>
-
-        <article>
-          <h3>Meia Console</h3>
-          <p>Meias com padrão retro de console de videogame. Conforto e estilo em um só produto.</p>
-          <p><strong>R$ 29,90</strong></p>
-          <button class="btn">Adicionar ao Carrinho</button>
-        </article>
-      </div>
-    </section>
-
-    <!-- Seção Sobre -->
-    <section id="sobre">
-      <h2>Sobre a SyntaxWear</h2>
-      <article>
-        <h3>Nossa Missão</h3>
-        <p>A SyntaxWear nasceu da paixão por tecnologia e moda. Acreditamos que programadores e desenvolvedores merecem
-          roupas que reflitam sua identidade e profissão.</p>
-      </article>
-
-      <article>
-        <h3>Por que Escolher a Gente?</h3>
-        <p>✓ Produtos de alta qualidade<br>
-          ✓ Design pensado para devs<br>
-          ✓ Entrega rápida e segura<br>
-          ✓ Suporte ao cliente 24/7<br>
-          ✓ Devolução garantida em 30 dias</p>
-      </article>
-    </section>
-
-    <!-- Seção Contato -->
-    <section id="contato">
-      <h2>Entre em Contato</h2>
-      <article>
-        <h3>Dúvidas?</h3>
-        <p>Email: contato@syntaxwear.com</p>
-        <p>Telefone: (11) 98765-4321</p>
-        <p>Horário de atendimento: Segunda a Sexta, 9h às 18h</p>
-      </article>
+      <div class="card sneaker-purple"></div>
+      <div class="card model"></div>
+      <div class="card sneaker-color"></div>
+      <div class="card sneaker-white"></div>
+      <div class="card sneaker-silver"></div>
     </section>
   </main>
 
   <!-- Footer -->
-  <footer>
+  <footer class="footer">
     <div class="footer-content">
-      <h3>SyntaxWear</h3>
-      <p>&copy; 2026 SyntaxWear. Todos os direitos reservados.</p>
-      <p>
-        <a href="#privacidade">Privacidade</a> |
-        <a href="#termos">Termos de Uso</a> |
-        <a href="#faq">FAQ</a>
-      </p>
-      <p>Siga-nos nas redes sociais</p>
+      <!-- Seção Newsletter e Redes Sociais -->
+      <div class="footer-left">
+        <form class="newsletter-form">
+          <label for="newsletter-email">Inscreva-se em nosso e-mail</label>
+          <input type="email" placeholder="email@email.com" aria-label="Inscreva-se">
+        </form>
+
+        <div class="social-media">
+          <p>Redes sociais</p>
+          <div class="social-icons">
+            <a href="#instagram" aria-label="Instagram">
+              <img src="./src/images/icons/icon-insta.svg" alt="Instagram">
+            </a>
+            <a href="#whatsapp" aria-label="WhatsApp">
+              <img src="./src/images/icons/icon-whatsapp.svg" alt="WhatsApp">
+            </a>
+            <a href="#tiktok" aria-label="TikTok">
+              <img src="./src/images/icons/icon-tiktok.svg" alt="TikTok">
+            </a>
+            <a href="#facebook" aria-label="Facebook">
+              <img src="./src/images/icons/icon-facebook.svg" alt="Facebook">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seções de Links -->
+      <div class="footer-right">
+        <nav class="footer-nav">
+          <ul>
+            <li><span>Masculino</span>
+            </li>
+            <li><a href="#">Casual</a></li>
+            <li><a href="#">Esporte</a></li>
+            <li><a href="#">Moderno</a></li>
+            <li><a href="#">Futurista</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><span>Feminino</span></li>
+            <li><a href="#">Casual</a></li>
+            <li><a href="#">Esporte</a></li>
+            <li><a href="#">Moderno</a></li>
+            <li><a href="#">Futurista</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><span>Outlet</span></li>
+            <li><a href="#">Masculino</a></li>
+            <li><a href="#">Feminino</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><span>Nossas lojas</span></li>
+            <li><a href="#">Loja física</a></li>
+            <li><a href="#">Loja online</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><span>Sobre</span></li>
+            <li><a href="#">Quem somos</a></li>
+            <li><a href="#">Missão</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>Copyright. All Rights Reserved</p>
     </div>
   </footer>
 </body>
