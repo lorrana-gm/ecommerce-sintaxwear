@@ -6,7 +6,7 @@
     .menu-icon {
         display: block;
         cursor: pointer;
-        z-index: 1001   ;
+        z-index: 1001;
     }
 
     .nav-container {
@@ -51,8 +51,106 @@
         justify-content: center;
     }
 
-    .menu-toggle:checked ~ .nav-container {
+    .menu-toggle:checked~.nav-container {
         right: 0;
     }
 
+    main {
+        padding: 0.625rem;
+    }
+
+}
+
+@media (max-width: 1000px){
+    .footer-content {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    .footer-nav ul {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .footer-social {
+        gap: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 1rem;
+        padding: 1.5rem 0.1rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 660px;
+        background-image: url(../images/banners/hero-mobile.jpg);
+    }
+       .hero-overlay {
+            padding: 0;
+    }
+
+    .hero-content .hero-title {
+        font-size: 1.5rem;
+    }
+
+    .hero-content .hero-sbtitle{
+        font-size: 1.25rem;
+    }
+
+    .hero-content {
+        max-width: 330px;
+        margin: 0 auto;
+    }
+
+    .btn {
+        font-size: 1.1rem;
+    }
+
+    .grid-section {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(5, auto);
+        grid-template-areas: "highlight highlight"
+        "sneaker-white sneaker-white"
+        "model sneaker-color"
+        "model sneaker-silver"
+        "sneaker-purple sneaker-purple";
+        max-width: 100%;
+        gap: 0.625rem;
+    }
+
+    .highlight {
+        min-height: 500px;
+    }
+
+    .model {
+        min-height: 370px;
+    }
+
+    .sneaker-white, .sneaker-purple {
+        min-height: 190px;
+    }
+
+}
+
+@media (max-width: 540px) {
+    .category-card {
+        width: 100%;
+    }
+
+     .footer-right {
+        flex-direction: column;
+    }
+
+    .footer-content{
+        display: flex;
+        gap: 4rem;
+    }
+
+    .footer-nav ul {
+        gap: 0.625rem;
+    }
 }
